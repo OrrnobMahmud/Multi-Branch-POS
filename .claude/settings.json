@@ -1,0 +1,12 @@
+{
+  "extraKnownMarketplaces": {
+    "cloudflare": {
+      "source": { "source": "github", "repo": "cloudflare/skills" }
+    }
+  },
+  "enabledPlugins": {
+    "mattpocock-skills@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
+    "cloudflare@cloudflare": true
+  }
+}
